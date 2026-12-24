@@ -86,9 +86,13 @@ nav a:hover{text-decoration:underline;text-underline-offset:4px}
 .cards{display:grid;gap:18px}
 .card{position:relative;background:var(--paper);border-radius:14px;padding:12px 12px 26px;box-shadow:0 1px 0 rgba(58,73,52,.12)}
 .card .ph{aspect-ratio:4/3;margin-bottom:20px}
-.ba{position:relative;margin-bottom:20px}.ba .cimg{aspect-ratio:4/5;margin:0;display:block}
-.ba::before,.ba::after{position:absolute;left:10px;font:500 10px/1 Poppins,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:#fff;background:rgba(41,40,35,.55);padding:6px 9px;border-radius:99px;-webkit-backdrop-filter:blur(4px);backdrop-filter:blur(4px)}
-.ba::before{content:"antes";top:10px}.ba::after{content:"depois";top:calc(50% + 10px)}
+.res{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 20px 18px;margin-top:36px;-webkit-overflow-scrolling:touch}
+.res figure{flex:none;scroll-snap-align:center;background:var(--paper);border-radius:14px;padding:10px 10px 16px}
+.res .pair{display:flex;gap:4px;height:clamp(230px,62vw,340px)}
+.res .pair div{position:relative;height:100%}
+.res img{height:100%;width:auto;display:block;border-radius:8px}
+.res .pair div::after{content:attr(data-l);position:absolute;left:8px;bottom:8px;font:500 10px/1 Poppins,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:#fff;background:rgba(41,40,35,.6);padding:6px 9px;border-radius:99px}
+.res figcaption{font-size:.88rem;padding:12px 4px 0;color:var(--ink)}
 .cimg{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:12px;margin-bottom:20px}
 .card h3,.card p{padding-inline:12px}
 .card h3{margin-bottom:8px}
@@ -223,12 +227,13 @@ footer .wrap{position:relative}
   <div class="wrap">
     <div class="head"><p class="eyebrow">Tratamentos</p><h2>Estética dental e facial, com cuidado em cada detalhe</h2></div>
     <div class="cards">
-      <article class="card"><div class="ba"><img class="cimg" src="/assets/ba-lentes.jpg" alt="Antes e depois de lentes naturais" width="800" height="1004" loading="lazy"></div><h3>Lentes naturais</h3><p>Para quem quer renovar o sorriso mantendo a naturalidade. A avaliação mostra se é o caminho certo para você.</p></article>
-      <article class="card"><div class="ba"><img class="cimg" src="/assets/ba-clareamento.jpg" alt="Antes e depois de tratamento estético do sorriso" width="800" height="1004" loading="lazy"></div><h3>Clareamento e limpeza</h3><p>O cuidado de base para um sorriso saudável e luminoso, do check-up ao clareamento.</p></article>
-      <article class="card"><div class="ba"><img class="cimg" src="/assets/ba-estetica.jpg" alt="Antes e depois de harmonização labial" width="800" height="1004" loading="lazy"></div><h3>Estética facial</h3><p>Harmonização facial, preenchimento, perfiloplastia e rinomodelação, para realçar a beleza com equilíbrio.</p></article>
-      <article class="card"><div class="ba"><img class="cimg" src="/assets/ba-botox.jpg" alt="Antes e depois de botox na testa" width="800" height="1004" loading="lazy"></div><h3>Botox</h3><p>Suavização das linhas de expressão, com avaliação individual e foco na naturalidade.</p></article>
+      <article class="card"><h3>Lentes naturais</h3><p>Para quem quer renovar o sorriso mantendo a naturalidade. A avaliação mostra se é o caminho certo para você.</p></article>
+      <article class="card"><h3>Clareamento e limpeza</h3><p>O cuidado de base para um sorriso saudável e luminoso, do check-up ao clareamento.</p></article>
+      <article class="card"><h3>Estética facial</h3><p>Harmonização facial, preenchimento, perfiloplastia e rinomodelação, para realçar a beleza com equilíbrio.</p></article>
+      <article class="card"><h3>Botox</h3><p>Suavização das linhas de expressão, com avaliação individual e foco na naturalidade.</p></article>
     </div>
   </div>
+  <div class="res" aria-label="Resultados"><figure><div class="pair"><div data-l="antes"><img src="/assets/r-diastemas-a.jpg" alt="Antes: Fechamento de diastemas com lentes em resina" loading="lazy"></div><div data-l="depois"><img src="/assets/r-diastemas-d.jpg" alt="Depois: Fechamento de diastemas com lentes em resina" loading="lazy"></div></div><figcaption>Fechamento de diastemas com lentes em resina</figcaption></figure><figure><div class="pair"><div data-l="antes"><img src="/assets/r-lentes-a.jpg" alt="Antes: Lentes dentais" loading="lazy"></div><div data-l="depois"><img src="/assets/r-lentes-d.jpg" alt="Depois: Lentes dentais" loading="lazy"></div></div><figcaption>Lentes dentais</figcaption></figure><figure><div class="pair"><div data-l="antes"><img src="/assets/r-harmonizacao-a.jpg" alt="Antes: Harmonização facial" loading="lazy"></div><div data-l="depois"><img src="/assets/r-harmonizacao-d.jpg" alt="Depois: Harmonização facial" loading="lazy"></div></div><figcaption>Harmonização facial</figcaption></figure><figure><div class="pair"><div data-l="antes"><img src="/assets/r-perfilo-a.jpg" alt="Antes: Perfiloplastia" loading="lazy"></div><div data-l="depois"><img src="/assets/r-perfilo-d.jpg" alt="Depois: Perfiloplastia" loading="lazy"></div></div><figcaption>Perfiloplastia</figcaption></figure><figure><div class="pair"><div data-l="antes"><img src="/assets/r-rino-a.jpg" alt="Antes: Rinomodelação" loading="lazy"></div><div data-l="depois"><img src="/assets/r-rino-d.jpg" alt="Depois: Rinomodelação" loading="lazy"></div></div><figcaption>Rinomodelação</figcaption></figure><figure><div class="pair"><div data-l="antes"><img src="/assets/r-face1-a.jpg" alt="Antes: Full face" loading="lazy"></div><div data-l="depois"><img src="/assets/r-face1-d.jpg" alt="Depois: Full face" loading="lazy"></div></div><figcaption>Full face</figcaption></figure><figure><div class="pair"><div data-l="antes"><img src="/assets/r-face2-a.jpg" alt="Antes: Full face" loading="lazy"></div><div data-l="depois"><img src="/assets/r-face2-d.jpg" alt="Depois: Full face" loading="lazy"></div></div><figcaption>Full face</figcaption></figure><figure><div class="pair"><div><img src="/assets/r-botox.jpg" alt="Resultados de botox" loading="lazy"></div></div><figcaption>Botox</figcaption></figure></div>
 </section>
 
 <section id="instagram" class="insta">
