@@ -86,6 +86,11 @@ nav a:hover{text-decoration:underline;text-underline-offset:4px}
 .cards{display:grid;gap:18px}
 .card{position:relative;background:var(--paper);border-radius:14px;padding:12px 12px 26px;box-shadow:0 1px 0 rgba(58,73,52,.12)}
 .card .ph{aspect-ratio:4/3;margin-bottom:20px}
+.hint{text-align:center;font:500 11px/1 Poppins,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--sage);margin-top:32px}
+.hint+.res{margin-top:14px}.res img{cursor:zoom-in}
+.lb{position:fixed;inset:0;z-index:99;background:rgba(30,34,27,.92);display:none;align-items:center;justify-content:center;padding:18px;cursor:zoom-out}
+.lb.on{display:flex}.lb img{max-width:100%;max-height:100%;border-radius:10px;cursor:zoom-out}
+.lb button{position:absolute;top:14px;right:16px;background:none;border:0;color:#fff;font-size:34px;line-height:1;cursor:pointer}
 .res{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 20px 18px;margin-top:36px;-webkit-overflow-scrolling:touch}
 .res figure{flex:none;scroll-snap-align:center;background:var(--paper);border-radius:14px;padding:10px 10px 16px}
 .res .pair{display:flex;gap:4px;height:clamp(230px,62vw,340px)}
@@ -203,6 +208,20 @@ footer .wrap{position:relative}
   </div>
 </section>
 
+<section id="cuidados">
+  <div class="wrap">
+    <div class="head"><p class="eyebrow">Tratamentos</p><h2>Estética dental e facial, com cuidado em cada detalhe</h2></div>
+    <div class="cards">
+      <article class="card"><h3>Lentes naturais</h3><p>Para quem quer renovar o sorriso mantendo a naturalidade. A avaliação mostra se é o caminho certo para você.</p></article>
+      <article class="card"><h3>Clareamento e limpeza</h3><p>O cuidado de base para um sorriso saudável e luminoso, do check-up ao clareamento.</p></article>
+      <article class="card"><h3>Estética facial</h3><p>Harmonização facial, preenchimento, perfiloplastia e rinomodelação, para realçar a beleza com equilíbrio.</p></article>
+      <article class="card"><h3>Botox</h3><p>Suavização das linhas de expressão, com avaliação individual e foco na naturalidade.</p></article>
+    </div>
+  </div>
+  <p class="hint">Toque em uma foto para ampliar</p>
+  <div class="res" aria-label="Resultados"><figure><div class="pair"><div data-l="antes"><img src="/assets/r-diastemas-a.jpg" alt="Antes: Fechamento de diastemas com lentes em resina" loading="lazy"></div><div data-l="depois"><img src="/assets/r-diastemas-d.jpg" alt="Depois: Fechamento de diastemas com lentes em resina" loading="lazy"></div></div><figcaption>Fechamento de diastemas com lentes em resina</figcaption></figure><figure><div class="pair"><div data-l="antes"><img src="/assets/r-lentes-a.jpg" alt="Antes: Lentes dentais" loading="lazy"></div><div data-l="depois"><img src="/assets/r-lentes-d.jpg" alt="Depois: Lentes dentais" loading="lazy"></div></div><figcaption>Lentes dentais</figcaption></figure><figure><div class="pair"><div data-l="antes"><img src="/assets/r-harmonizacao-a.jpg" alt="Antes: Harmonização facial" loading="lazy"></div><div data-l="depois"><img src="/assets/r-harmonizacao-d.jpg" alt="Depois: Harmonização facial" loading="lazy"></div></div><figcaption>Harmonização facial</figcaption></figure><figure><div class="pair"><div data-l="antes"><img src="/assets/r-perfilo-a.jpg" alt="Antes: Perfiloplastia" loading="lazy"></div><div data-l="depois"><img src="/assets/r-perfilo-d.jpg" alt="Depois: Perfiloplastia" loading="lazy"></div></div><figcaption>Perfiloplastia</figcaption></figure><figure><div class="pair"><div data-l="antes"><img src="/assets/r-rino-a.jpg" alt="Antes: Rinomodelação" loading="lazy"></div><div data-l="depois"><img src="/assets/r-rino-d.jpg" alt="Depois: Rinomodelação" loading="lazy"></div></div><figcaption>Rinomodelação</figcaption></figure><figure><div class="pair"><div data-l="antes"><img src="/assets/r-face1-a.jpg" alt="Antes: Full face" loading="lazy"></div><div data-l="depois"><img src="/assets/r-face1-d.jpg" alt="Depois: Full face" loading="lazy"></div></div><figcaption>Full face</figcaption></figure><figure><div class="pair"><div data-l="antes"><img src="/assets/r-face2-a.jpg" alt="Antes: Full face" loading="lazy"></div><div data-l="depois"><img src="/assets/r-face2-d.jpg" alt="Depois: Full face" loading="lazy"></div></div><figcaption>Full face</figcaption></figure><figure><div class="pair"><div data-l="antes"><img src="/assets/r-botox-a.jpg" alt="Antes: Botox" loading="lazy"></div><div data-l="depois"><img src="/assets/r-botox-d.jpg" alt="Depois: Botox" loading="lazy"></div></div><figcaption>Botox</figcaption></figure></div>
+</section>
+
 <section id="clinica" class="alt">
   <div class="wrap clinic">
     <div>
@@ -221,19 +240,6 @@ footer .wrap{position:relative}
       <img class="c3" src="/assets/ambiente-2.jpg" alt="Sala de atendimento com vista para o bairro" width="900" height="1200" loading="lazy">
     </div>
   </div>
-</section>
-
-<section id="cuidados">
-  <div class="wrap">
-    <div class="head"><p class="eyebrow">Tratamentos</p><h2>Estética dental e facial, com cuidado em cada detalhe</h2></div>
-    <div class="cards">
-      <article class="card"><h3>Lentes naturais</h3><p>Para quem quer renovar o sorriso mantendo a naturalidade. A avaliação mostra se é o caminho certo para você.</p></article>
-      <article class="card"><h3>Clareamento e limpeza</h3><p>O cuidado de base para um sorriso saudável e luminoso, do check-up ao clareamento.</p></article>
-      <article class="card"><h3>Estética facial</h3><p>Harmonização facial, preenchimento, perfiloplastia e rinomodelação, para realçar a beleza com equilíbrio.</p></article>
-      <article class="card"><h3>Botox</h3><p>Suavização das linhas de expressão, com avaliação individual e foco na naturalidade.</p></article>
-    </div>
-  </div>
-  <div class="res" aria-label="Resultados"><figure><div class="pair"><div data-l="antes"><img src="/assets/r-diastemas-a.jpg" alt="Antes: Fechamento de diastemas com lentes em resina" loading="lazy"></div><div data-l="depois"><img src="/assets/r-diastemas-d.jpg" alt="Depois: Fechamento de diastemas com lentes em resina" loading="lazy"></div></div><figcaption>Fechamento de diastemas com lentes em resina</figcaption></figure><figure><div class="pair"><div data-l="antes"><img src="/assets/r-lentes-a.jpg" alt="Antes: Lentes dentais" loading="lazy"></div><div data-l="depois"><img src="/assets/r-lentes-d.jpg" alt="Depois: Lentes dentais" loading="lazy"></div></div><figcaption>Lentes dentais</figcaption></figure><figure><div class="pair"><div data-l="antes"><img src="/assets/r-harmonizacao-a.jpg" alt="Antes: Harmonização facial" loading="lazy"></div><div data-l="depois"><img src="/assets/r-harmonizacao-d.jpg" alt="Depois: Harmonização facial" loading="lazy"></div></div><figcaption>Harmonização facial</figcaption></figure><figure><div class="pair"><div data-l="antes"><img src="/assets/r-perfilo-a.jpg" alt="Antes: Perfiloplastia" loading="lazy"></div><div data-l="depois"><img src="/assets/r-perfilo-d.jpg" alt="Depois: Perfiloplastia" loading="lazy"></div></div><figcaption>Perfiloplastia</figcaption></figure><figure><div class="pair"><div data-l="antes"><img src="/assets/r-rino-a.jpg" alt="Antes: Rinomodelação" loading="lazy"></div><div data-l="depois"><img src="/assets/r-rino-d.jpg" alt="Depois: Rinomodelação" loading="lazy"></div></div><figcaption>Rinomodelação</figcaption></figure><figure><div class="pair"><div data-l="antes"><img src="/assets/r-face1-a.jpg" alt="Antes: Full face" loading="lazy"></div><div data-l="depois"><img src="/assets/r-face1-d.jpg" alt="Depois: Full face" loading="lazy"></div></div><figcaption>Full face</figcaption></figure><figure><div class="pair"><div data-l="antes"><img src="/assets/r-face2-a.jpg" alt="Antes: Full face" loading="lazy"></div><div data-l="depois"><img src="/assets/r-face2-d.jpg" alt="Depois: Full face" loading="lazy"></div></div><figcaption>Full face</figcaption></figure><figure><div class="pair"><div><img src="/assets/r-botox.jpg" alt="Resultados de botox" loading="lazy"></div></div><figcaption>Botox</figcaption></figure></div>
 </section>
 
 <section id="instagram" class="insta">
@@ -341,5 +347,11 @@ footer .wrap{position:relative}
     <p class="f-base">© 2026 Clínica Nicole Guedes. Todos os direitos reservados.</p>
   </div>
 </footer>
+<div class="lb" id="lb" role="dialog" aria-label="Foto ampliada"><button type="button" aria-label="Fechar">&times;</button><img alt=""></div>
+<script>
+(function(){var lb=document.getElementById('lb'),im=lb.querySelector('img');
+document.querySelectorAll('.res img').forEach(function(i){i.addEventListener('click',function(){im.src=i.src;im.alt=i.alt;lb.classList.add('on')})});
+function c(){lb.classList.remove('on')}lb.addEventListener('click',c);document.addEventListener('keydown',function(e){if(e.key==='Escape')c()})})();
+</script>
 </body>
 </html>
